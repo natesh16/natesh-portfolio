@@ -150,13 +150,13 @@ header.site-header {
   color: #ffffff
 }
 
-nav {
+header.site-header nav {
   display: flex;
   align-items: center;
   gap: 28px
 }
 
-nav a {
+header.site-header nav a {
   font-size: 14px;
   color: #9ca3af;
   padding: 4px 0;
@@ -164,14 +164,14 @@ nav a {
   transition: color .2s, border-color .2s
 }
 
-nav a:hover,
-nav a[data-active],
-nav a.on {
+header.site-header nav a:hover,
+header.site-header nav a[data-active],
+header.site-header nav a.on {
   color: var(--mint);
   border-color: var(--mint)
 }
 
-nav .dl-nav {
+header.site-header nav .dl-nav {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -183,7 +183,7 @@ nav .dl-nav {
   border: 1px solid var(--mint)
 }
 
-nav .dl-nav:hover {
+header.site-header nav .dl-nav:hover {
   color: var(--mint);
   background: transparent;
   border-color: var(--mint)
@@ -205,7 +205,7 @@ nav .dl-nav:hover {
     display: block
   }
 
-  nav {
+  header.site-header nav {
     position: fixed;
     top: var(--hdr);
     left: 0;
@@ -219,17 +219,17 @@ nav .dl-nav:hover {
     display: none
   }
 
-  nav.open {
+  header.site-header nav.open {
     display: flex
   }
 
-  nav a {
+  header.site-header nav a {
     padding: 14px 0;
     border-bottom: 1px solid var(--border-dark);
     font-size: 16px
   }
 
-  nav .dl-nav {
+  header.site-header nav .dl-nav {
     justify-content: center;
     margin-top: 16px;
     border-radius: 6px
