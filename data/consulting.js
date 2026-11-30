@@ -163,33 +163,98 @@ export const inquiry = {
   ],
 };
 
-export const featuredProject = {
-  badge: 'Live Production Demo',
-  title: 'ShopVerse — Full-Stack E-Commerce Platform & Admin Suite',
-  summary:
-    'A complete end-to-end e-commerce platform built with Next.js 16, React 19, TypeScript, and Zustand—featuring a conversion-focused storefront, customer account & invoice portal, and a 9-module admin dashboard with Recharts analytics.',
-  liveUrl: 'https://ecommerce-netnexis.vercel.app/',
-  highlights: [
-    'Storefront with search, product comparison, wishlist, coupons & cart',
-    'Multi-step checkout, order tracking & printable customer invoices',
-    '9-module Admin Suite: Recharts analytics, inventory, orders, coupons & CMS',
-    'Validated with Zod + React Hook Form, Vitest unit tests & Playwright E2E',
-  ],
-  metrics: [
-    { value: '30+', label: 'App Routes & Views' },
-    { value: '14', label: 'Zustand State Stores' },
-    { value: 'E2E', label: 'Vitest + Playwright QA' },
-  ],
-  stack: [
-    'Next.js 16',
-    'React 19',
-    'TypeScript',
-    'Tailwind CSS 4',
-    'Zustand 5',
-    'Recharts',
-    'Zod',
-    'Framer Motion',
-    'Playwright',
-    'Vitest',
-  ],
-};
+export const featuredProjects = [
+  {
+    id: 'shopverse',
+    badge: 'Live Production Demo',
+    title: 'ShopVerse — Full-Stack E-Commerce Platform & Admin Suite',
+    summary:
+      'A complete end-to-end e-commerce platform built with Next.js 16, React 19, TypeScript, and Zustand—featuring a conversion-focused storefront, customer account & invoice portal, and a 9-module admin dashboard with Recharts analytics.',
+    liveUrl: 'https://ecommerce-netnexis.vercel.app/',
+    highlights: [
+      'Storefront with search, product comparison, wishlist, coupons & cart',
+      'Multi-step checkout, order tracking & printable customer invoices',
+      '9-module Admin Suite: Recharts analytics, inventory, orders, coupons & CMS',
+      'Validated with Zod + React Hook Form, Vitest unit tests & Playwright E2E',
+    ],
+    metrics: [
+      { value: '30+', label: 'App Routes & Views' },
+      { value: '14', label: 'Zustand State Stores' },
+      { value: 'E2E', label: 'Vitest + Playwright QA' },
+    ],
+    stack: [
+      'Next.js 16',
+      'React 19',
+      'TypeScript',
+      'Tailwind CSS 4',
+      'Zustand 5',
+      'Recharts',
+      'Zod',
+      'Framer Motion',
+      'Playwright',
+      'Vitest',
+    ],
+    ctaLabel: 'Want a custom store like this?',
+  },
+  {
+    id: 'marketlens',
+    badge: 'Custom & Internal Use',
+    title: 'MarketLens — Stock Market & Fundamental Research Platform',
+    summary:
+      'A full-stack financial research and market-monitoring platform built specifically for personal and custom internal use—combining live price charts, fundamental analysis, automated alerts, and a containerized MERN + Python analytics pipeline.',
+    liveUrl: 'https://marketlenc.vercel.app/',
+    highlights: [
+      'Built for own & custom internal workflows—not an off-the-shelf template',
+      'Interactive price charts, day-range indicators, stock search & fundamental research',
+      'Real-time Server-Sent Events (SSE), alert engine & automated data cleaning',
+      'Hardened Express API (Helmet, rate limiting, Zod) + Docker Compose deployment',
+    ],
+    metrics: [
+      { value: 'SSE', label: 'Real-Time Event Stream' },
+      { value: 'MERN', label: 'React + Express + MongoDB' },
+      { value: 'Docker', label: 'Multi-Container Stack' },
+    ],
+    stack: [
+      'React 18',
+      'TypeScript',
+      'Vite',
+      'Recharts',
+      'Express',
+      'MongoDB',
+      'Zod',
+      'Python',
+      'Docker',
+      'Vitest',
+    ],
+    ctaLabel: 'Need a custom internal tool like this?',
+  },
+  {
+    id: 'jsr-travels',
+    badge: 'Company Profile Website',
+    title: 'JSR Travels — Corporate Mobility Company Profile Page',
+    summary:
+      'A multi-page company profile website built for JSR Travels Pvt. Ltd., showcasing their corporate employee transportation services, fleet categories, safety & tracking technology, sustainability initiatives, and direct client enquiry flows.',
+    liveUrl: 'https://jsrtravels-dfderuskk-netnexis.vercel.app/',
+    highlights: [
+      'Multi-page company profile covering About, Services, Fleet, Safety Tech & Sustainability',
+      'Interactive fleet showcase, client sector highlights & leadership overview',
+      'Smooth motion & scroll experience powered by Framer Motion, GSAP & Lenis',
+      'Built-in technical SEO with dynamic sitemap, robots.txt & structured metadata',
+    ],
+    metrics: [
+      { value: '7+', label: 'Company Profile Pages' },
+      { value: 'SEO', label: 'Sitemap + Metadata' },
+      { value: '60fps', label: 'GSAP + Lenis Motion' },
+    ],
+    stack: [
+      'Next.js 15',
+      'React 19',
+      'TypeScript',
+      'Tailwind CSS 4',
+      'Framer Motion',
+      'GSAP',
+      'Lenis',
+    ],
+    ctaLabel: 'Need a company profile website like this?',
+  },
+];
