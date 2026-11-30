@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { FaEnvelope, FaPhoneAlt, FaLinkedinIn, FaGithub } from 'react-icons/fa';
+import { FaEnvelope, FaLinkedinIn, FaGithub } from 'react-icons/fa';
 import { profile } from '../data/portfolio';
 
 const rules = {
@@ -15,7 +15,6 @@ const socials = [
   { label: 'LinkedIn', href: profile.linkedin, Icon: FaLinkedinIn, external: true },
   { label: 'GitHub', href: profile.github, Icon: FaGithub, external: true },
   { label: 'Email', href: `mailto:${profile.email}`, Icon: FaEnvelope },
-  { label: 'Phone', href: profile.phoneHref, Icon: FaPhoneAlt },
 ];
 
 export default function Contact() {
@@ -71,10 +70,6 @@ export default function Contact() {
             <a href={`mailto:${profile.email}`}>
               <FaEnvelope aria-hidden="true" />
               <span>{profile.email}</span>
-            </a>
-            <a href={profile.phoneHref}>
-              <FaPhoneAlt aria-hidden="true" />
-              <span>{profile.phone}</span>
             </a>
             <a className="ext" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
               <FaLinkedinIn aria-hidden="true" />

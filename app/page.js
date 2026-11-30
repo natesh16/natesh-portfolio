@@ -1,5 +1,6 @@
 import Hero from '../components/Hero';
 import Services from '../components/Services';
+import FeaturedWork from '../components/FeaturedWork';
 import Pricing from '../components/Pricing';
 import ClientDetails from '../components/ClientDetails';
 import Contact from '../components/Contact';
@@ -38,6 +39,7 @@ export default function Home() {
     <main id="main">
       <Hero />
       <Services />
+      <FeaturedWork />
       <Pricing />
       <ClientDetails />
       <Contact />

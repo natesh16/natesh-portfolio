@@ -162,3 +162,34 @@ export const inquiry = {
     'I need a recommendation',
   ],
 };
+
+export const featuredProject = {
+  badge: 'Live Production Demo',
+  title: 'ShopVerse — Full-Stack E-Commerce Platform & Admin Suite',
+  summary:
+    'A complete end-to-end e-commerce platform built with Next.js 16, React 19, TypeScript, and Zustand—featuring a conversion-focused storefront, customer account & invoice portal, and a 9-module admin dashboard with Recharts analytics.',
+  liveUrl: 'https://ecommerce-netnexis.vercel.app/',
+  highlights: [
+    'Storefront with search, product comparison, wishlist, coupons & cart',
+    'Multi-step checkout, order tracking & printable customer invoices',
+    '9-module Admin Suite: Recharts analytics, inventory, orders, coupons & CMS',
+    'Validated with Zod + React Hook Form, Vitest unit tests & Playwright E2E',
+  ],
+  metrics: [
+    { value: '30+', label: 'App Routes & Views' },
+    { value: '14', label: 'Zustand State Stores' },
+    { value: 'E2E', label: 'Vitest + Playwright QA' },
+  ],
+  stack: [
+    'Next.js 16',
+    'React 19',
+    'TypeScript',
+    'Tailwind CSS 4',
+    'Zustand 5',
+    'Recharts',
+    'Zod',
+    'Framer Motion',
+    'Playwright',
+    'Vitest',
+  ],
+};

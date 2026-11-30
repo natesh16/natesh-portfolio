@@ -125,8 +125,7 @@ const jsonLd = {
       description,
       slogan: SITE_TAGLINE,
       email: profile.email,
-      telephone: profile.phone.replace(/\s/g, ''),
-      priceRange: '$300 - $2,000+',
+      priceRange: '$50 - $2,000+',
       currenciesAccepted: 'USD, GBP, EUR, AED, INR',
       paymentAccepted: 'Stripe, PayPal, Payoneer, Bank transfer',
       areaServed: [
