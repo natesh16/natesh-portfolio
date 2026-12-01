@@ -257,4 +257,34 @@ export const featuredProjects = [
     ],
     ctaLabel: 'Need a company profile website like this?',
   },
+  {
+    id: 'voiceover-studio',
+    badge: 'AI Audio & SaaS Tool',
+    title: 'Voiceover Studio — AI Text-to-Speech & Audio Generation Tool',
+    summary:
+      'A full-stack AI voiceover studio powered by the Google Gemini API—enabling creators and teams to generate natural, studio-grade narration with customizable voice profiles, emotion control, speaking pace (WPM), live waveform playback, and WAV export.',
+    liveUrl: 'https://audio-gen-tool.vercel.app/',
+    repoUrl: 'https://github.com/natesh16/Audio-gen-tool',
+    highlights: [
+      'Curated male & female voice catalog with detailed timbre, pitch & accent profiles',
+      'Emotion variation, speaking speed (WPM) & script duration estimator controls',
+      'Interactive StudioPlayer with live audio visualizer, take history & WAV download',
+      'Express + TypeScript backend integrated with @google/genai and Docker support',
+    ],
+    metrics: [
+      { value: 'Gemini', label: 'AI TTS Engine' },
+      { value: 'WAV', label: 'Studio Audio Export' },
+      { value: 'React 19', label: 'Vite + Express API' },
+    ],
+    stack: [
+      'React 19',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS 4',
+      'Express',
+      'Google Gemini API',
+      'Docker',
+    ],
+    ctaLabel: 'Want a custom AI tool like this?',
+  },
 ];

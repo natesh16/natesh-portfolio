@@ -1,4 +1,4 @@
-import { FiArrowUpRight, FiCheck, FiExternalLink, FiLock } from 'react-icons/fi';
+import { FiArrowUpRight, FiCheck, FiExternalLink, FiGithub, FiLock } from 'react-icons/fi';
 import { featuredProjects } from '../data/consulting';
 
 export default function FeaturedWork() {
@@ -29,22 +29,35 @@ export default function FeaturedWork() {
                   </h3>
                 </div>
 
-                {project.liveUrl ? (
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-mint px-4 py-2.5 text-[13.5px] font-semibold text-obsidian transition hover:bg-[#6ee7b7]"
-                  >
-                    View Live Demo
-                    <FiExternalLink aria-hidden="true" />
-                  </a>
-                ) : (
-                  <span className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-solid border-white/15 bg-white/[0.04] px-3.5 py-2 font-mono text-[11.5px] text-[#9ca3af]">
-                    <FiLock aria-hidden="true" />
-                    Private / Custom Build
-                  </span>
-                )}
+                <div className="flex flex-wrap gap-3">
+                  {project.liveUrl ? (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-mint px-4 py-2.5 text-[13.5px] font-semibold text-obsidian transition hover:bg-[#6ee7b7]"
+                    >
+                      View Live Demo
+                      <FiExternalLink aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <span className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-solid border-white/15 bg-white/[0.04] px-3.5 py-2 font-mono text-[11.5px] text-[#9ca3af]">
+                      <FiLock aria-hidden="true" />
+                      Private / Custom Build
+                    </span>
+                  )}
+                  {project.repoUrl ? (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-2 rounded-lg border border-solid border-white/15 bg-white/[0.04] px-4 py-2.5 text-[13.5px] font-medium text-[#d1d5db] transition hover:border-mint/50 hover:text-mint"
+                    >
+                      <FiGithub aria-hidden="true" />
+                      Source Code
+                    </a>
+                  ) : null}
+                </div>
               </div>
 
               <div className="mt-7 grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
