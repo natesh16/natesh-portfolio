@@ -1,0 +1,19 @@
+// Minimal line and shape accents that sit in the page margins. Thin strokes,
+// low contrast and very slow motion: they add rhythm to empty space without
+// competing with the content.
+export default function LineAccents() {
+  return (
+    <div className="accents" aria-hidden="true">
+      <span className="acc acc-line-v" />
+      <span className="acc acc-line-h" />
+      <span className="acc acc-plus">+</span>
+      <span className="acc acc-cross">×</span>
+      <span className="acc acc-square" />
+
+      <svg className="acc acc-ring" viewBox="0 0 120 120" fill="none">
+        <circle cx="60" cy="60" r="52" stroke="currentColor" strokeDasharray="2 10" strokeWidth="1" />
+        <circle cx="60" cy="8" r="2.2" fill="currentColor" />
+      </svg>
+    </div>
+  );
+}

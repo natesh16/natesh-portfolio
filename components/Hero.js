@@ -3,6 +3,7 @@ import { FiArrowRight, FiArrowUpRight, FiCheck } from 'react-icons/fi';
 import { profile } from '../data/portfolio';
 import { hero } from '../data/consulting';
 import Button from './ui/Button';
+import Typewriter from './Typewriter';
 
 export default function Hero() {
   return (
@@ -21,7 +22,13 @@ export default function Hero() {
           </p>
 
           <h1 className="hero-title mt-6 font-semibold text-white">
-            {hero.headline} <span className="text-gradient">{hero.headlineAccent}</span>
+            <span className="sr-only">
+              {hero.headline} {hero.typed[0]}
+            </span>
+            <span aria-hidden="true">{hero.headline}</span>{' '}
+            <span className="text-gradient type-block" aria-hidden="true">
+              <Typewriter phrases={hero.typed} />
+            </span>
           </h1>
 
           <p className="mt-6 max-w-[56ch] text-[17px] leading-[1.7] text-[#a3aab8]">

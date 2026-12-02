@@ -16,6 +16,8 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Effects from '../components/Effects';
 import BackgroundFX from '../components/BackgroundFX';
+import LineAccents from '../components/LineAccents';
+import Particles from '../components/Particles';
 import SoundFX from '../components/SoundFX';
 
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
@@ -67,20 +69,11 @@ export const metadata = {
     url: SITE_URL,
     siteName: 'Natesh — Full-Stack Development & SEO',
     locale: 'en_US',
-    images: [
-      {
-        url: '/profile.png',
-        width: 1106,
-        height: 1422,
-        alt: 'Natesh — Full-Stack Web Developer & SEO Consultant',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: SITE_TITLE,
     description,
-    images: ['/profile.png'],
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || '',
@@ -94,11 +87,17 @@ const expertise = [
   'MERN stack',
   'React.js',
   'Next.js',
+  'Node.js',
   'E-commerce development',
+  'Shopify store development',
+  'API integration',
+  'MVP development',
   'Stripe and PayPal integration',
   'UI/UX design',
   'Technical SEO',
   'Core Web Vitals optimization',
+  'Website performance optimization',
+  'Responsive web design',
   'Amazon Web Services',
   'CI/CD automation',
 ];
@@ -124,6 +123,15 @@ const jsonLd = {
       image: absoluteUrl('/profile.png'),
       description,
       slogan: SITE_TAGLINE,
+      serviceType: [
+        'Freelance React development',
+        'Custom Shopify store development',
+        'API integration',
+        'MVP development',
+        'Website speed and Core Web Vitals optimization',
+        'Full-stack web application development',
+        'Responsive website design',
+      ],
       email: profile.email,
       priceRange: '$50 - $2,000+',
       currenciesAccepted: 'USD, GBP, EUR, AED, INR',
@@ -205,6 +213,10 @@ export default function RootLayout({ children }) {
         <a className="skip" href="#main">Skip to content</a>
         <div id="bar" aria-hidden="true" />
         <BackgroundFX />
+        <LineAccents />
+        <div className="surface" aria-hidden="true" />
+        <div className="surface-grain" aria-hidden="true" />
+        <Particles className="fx-particles" color="16, 185, 129" />
         <Navbar />
         {children}
         <Footer />

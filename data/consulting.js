@@ -3,10 +3,19 @@
 
 export const hero = {
   availability: 'Available for new projects',
-  headline: 'High-converting websites, scalable web apps &',
-  headlineAccent: 'SEO that ranks globally.',
+  headline: 'React developer for',
+  // Cycled through by the hero typewriter. Keep each phrase short enough to
+  // stay on two lines at the largest heading size, or the H1 gets very tall.
+  typed: [
+    'high-converting websites.',
+    'scalable React web apps.',
+    'custom Shopify stores.',
+    'API integrations that scale.',
+    'MVPs shipped in weeks.',
+    'Core Web Vitals that pass.',
+  ],
   subheadline:
-    "I'm Natesh — a full-stack developer and UI/UX designer helping startups, e-commerce brands and growing businesses turn traffic into revenue. From MERN applications to technical SEO, every decision is made to move a business metric.",
+    "I'm Natesh — a freelance full-stack developer and UI/UX designer helping startups, e-commerce brands and growing businesses turn traffic into revenue. From MERN applications and API integration to technical SEO, every decision is made to move a business metric.",
   primaryCta: 'Start a project',
   secondaryCta: 'View pricing',
   callCta: 'or book a free 20-minute call',
@@ -286,5 +295,34 @@ export const featuredProjects = [
       'Docker',
     ],
     ctaLabel: 'Want a custom AI tool like this?',
+  },
+  {
+    id: 'team-task-management',
+    badge: 'Multi-Tenant MERN SaaS',
+    title: 'Team Task Management — Multi-Tenant Workspace & Operations Platform',
+    summary:
+      'A full-stack multi-tenant team productivity and operations SaaS built on the MERN stack—featuring Kanban boards, task & time tracking, workflow automations, audit logs, billing, webhooks, and a Super Admin governance portal.',
+    highlights: [
+      'Multi-tenant organization onboarding, role-based access & Super Admin governance',
+      'Task management, Kanban boards, calendar, time tracking & team collaboration',
+      'Workflow automations, webhooks, integrations, AI assistant & audit center',
+      'Hardened Express API (JWT + HttpOnly cookies, Helmet), workers & Docker Compose',
+    ],
+    metrics: [
+      { value: '21+', label: 'REST API Modules' },
+      { value: 'MERN', label: 'Multi-Tenant SaaS' },
+      { value: 'Docker', label: 'CI/CD + Workers' },
+    ],
+    stack: [
+      'React 18',
+      'Vite',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'JWT',
+      'Docker',
+      'GitHub Actions',
+    ],
+    ctaLabel: 'Need a multi-tenant SaaS like this?',
   },
 ];

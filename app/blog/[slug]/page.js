@@ -32,12 +32,15 @@ export async function generateMetadata({ params }) {
       modifiedTime: post.updated || post.date,
       authors: [SITE_URL],
       tags: post.tags,
-      ...(post.image ? { images: [{ url: post.image, alt: post.title }] } : {}),
+      ...(post.image
+        ? { images: [{ url: post.image, alt: post.title }] }
+        : { images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: post.title }] }),
     },
     twitter: {
       card: 'summary_large_image',
       title: post.title,
       description: post.summary,
+      images: [post.image || '/opengraph-image'],
     },
   };
 }
