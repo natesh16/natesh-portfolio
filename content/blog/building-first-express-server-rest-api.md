@@ -333,3 +333,5 @@ This in-memory API is a starting point. For a production-ready Node.js REST API,
 Express.js makes it straightforward to build a Node.js server with readable routes and middleware. You have created a first server, seen how `req.params`, `req.query`, and `req.body` carry different kinds of data, and used GET, POST, PUT, and DELETE to build a Library Inventory CRUD REST API.
 
 Keep the request flow in mind: a client sends a URL, method, and data; Express matches the route; the handler validates and uses the request values; and the server returns a response with an appropriate status code and JSON payload. Build on this foundation with a database, validation, and security as your application grows.
+
+Next, learn how to structure resource-based endpoints, add reusable middleware and centralized error handling, and test your API in [the REST API design and Express middleware guide](/blog/rest-api-design-express-middleware-api-testing).
