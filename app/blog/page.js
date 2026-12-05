@@ -1,7 +1,7 @@
 import BlogList from '../../components/BlogList';
 import { getPosts, formatDate } from '../../lib/blog';
 
-const description = 'Writing on full-stack development, AWS and CI/CD automation by Natesh L.';
+const description = 'Practical guides on full-stack development, Node.js and Express.js APIs, AWS, and CI/CD automation by Natesh L.';
 
 export const metadata = {
   title: 'Blog',
@@ -27,7 +27,7 @@ export default function BlogIndex() {
         <p className="kicker">Blog</p>
         <h1 className="page-title">Notes from the build.</h1>
         <p className="sub">
-          Writing on full-stack development, AWS and CI/CD automation.
+          Practical guides on full-stack development, Node.js and Express.js APIs, AWS and CI/CD automation.
         </p>
         {posts.length ? (
           <BlogList posts={posts.map((p) => ({ ...p, date: formatDate(p.date), body: undefined }))} tags={tags} />
