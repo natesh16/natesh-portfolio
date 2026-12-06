@@ -2,6 +2,7 @@
 title: Complete HTML Guide: Beginner to Advanced
 date: 2026-11-25
 summary: A complete beginner-to-advanced HTML guide covering setup, syntax, boilerplate, semantics, forms, tables, accessibility, SEO and copy-ready code examples.
+image: /blog/complete-html-guide.jpg
 tags: HTML, Web Development, SEO, Accessibility
 ---
 
@@ -10,6 +11,8 @@ HTML (HyperText Markup Language) is the standard markup language used to create 
 > **Quick answer:** HTML is not a programming language. It is a structural markup language that tells browsers what text, images, links, forms and multimedia mean, so they can render the page correctly and assistive technology can understand it.
 
 This guide takes you from complete beginner to confident advanced usage: setting up your workspace, writing valid HTML5, using semantic tags, building accessible forms and tables, and applying SEO and performance best practices. Every section includes copy-ready code.
+
+![The complete HTML5 guide from beginner to advanced](/blog/complete-html-guide.jpg)
 
 ## Table of contents
 

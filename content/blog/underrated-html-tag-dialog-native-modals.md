@@ -2,12 +2,15 @@
 title: "Native <dialog>: The Most Underrated HTML Tag for Modals"
 date: 2026-11-25
 summary: Div-soup modals are optional. The native HTML dialog element gives you focus trapping, Esc handling, a real backdrop and smooth animations with almost no JavaScript.
+image: /blog/native-dialog-html-modals.jpg
 tags: HTML, Web Development, Accessibility, SEO, CSS
 ---
 
 Modals are one of the last places where developers still ship a whole library. The native `<dialog>` element already handles the hard parts: top layer, inert background, focus trap, Esc and a real backdrop.
 
 > **Quick answer:** Use `<dialog>` with an accessible name and open it with `showModal()`. Close it with `<form method="dialog">` or `dialog.close()`, style the backdrop with `::backdrop`, and listen to `close` when you need the result.
+
+![Native HTML dialog element for accessible modals](/blog/native-dialog-html-modals.jpg)
 
 ## Table of contents
 

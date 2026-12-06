@@ -2,6 +2,7 @@
 title: "JavaScript Fundamentals & DOM Manipulation for Beginners (Day 5)"
 date: 2026-11-28
 summary: "Learn JavaScript fundamentals and DOM manipulation in this beginner-friendly guide. Master let/const, functions, arrays, querySelector, addEventListener, and build an interactive Vanilla JS To-Do list."
+image: /blog/javascript-fundamentals-dom.jpg
 tags: JavaScript, DOM Manipulation, Web Development, Vanilla JS, Beginner
 ---
 
@@ -12,6 +13,8 @@ That changes today. You will learn the core building blocks of JavaScript, then 
 This is Day 5 of the web development series. If you are just joining, start with the [complete HTML guide](/blog/complete-html-guide-beginner-to-advanced), continue with [semantic HTML and accessible forms](/blog/semantic-html-forms-accessibility), then [CSS fundamentals](/blog/css-fundamentals-selectors-colors-box-model) and [responsive layouts with Flexbox and Grid](/blog/modern-responsive-layouts-flexbox-css-grid). Everything you build today sits on top of that foundation.
 
 > **Quick answer:** Default to `const` and switch to `let` only when a value must change. Select elements with `document.querySelector()`, update text with `textContent`, and react to users with `addEventListener()`. Call `event.preventDefault()` on forms to stop the page reload, then create and append new elements with `document.createElement()` and `appendChild()`.
+
+![JavaScript fundamentals, DOM manipulation, and events overview](/blog/javascript-fundamentals-dom.jpg)
 
 ## Table of contents
 

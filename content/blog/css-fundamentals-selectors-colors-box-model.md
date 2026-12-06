@@ -2,6 +2,7 @@
 title: "CSS Fundamentals for Beginners: Selectors, Colors & the CSS Box Model"
 date: 2026-11-26
 summary: "Master CSS fundamentals in this beginner guide. Learn how to link external stylesheets, use CSS selectors, understand specificity, and fix layout issues with the CSS Box Model and box-sizing: border-box."
+image: /blog/css-fundamentals-box-model.jpg
 tags: CSS, Web Development, CSS Box Model, CSS Selectors, box-sizing, Beginner
 ---
 
@@ -12,6 +13,8 @@ The cause is not padding itself. It is the default way browsers calculate the si
 If you are following the web development series, you already built the full HTML foundation in [the HTML guide](/blog/complete-html-guide-beginner-to-advanced) and cleaned up the markup with [semantic HTML and accessible forms](/blog/semantic-html-forms-accessibility). Now you will move beyond raw structure and learn how to bring those pages to life: targeting elements with precision, controlling color and typography, and spacing everything like a professional.
 
 > **Quick answer:** Put your styles in an external `styles.css` file, link it from `<head>` with `<link rel="stylesheet" href="styles.css">`, and start every stylesheet with `*, *::before, *::after { box-sizing: border-box; }`. That single rule stops padding and borders from inflating your declared widths.
+
+![CSS fundamentals: selectors, colors, and the CSS Box Model](/blog/css-fundamentals-box-model.jpg)
 
 ## Table of contents
 

@@ -2,6 +2,7 @@
 title: "Semantic HTML, Forms and Accessibility: Escaping Div Soup"
 date: 2026-11-25
 summary: Div soup still renders, but it tells search engines and screen readers nothing. Build semantic landmarks, a native HTML form and accessible images without a line of JavaScript.
+image: /blog/semantic-html-forms-accessibility.jpg
 tags: HTML, Web Development, Accessibility, SEO
 ---
 
@@ -10,6 +11,8 @@ A page built entirely from `<div>` elements still renders. That is the trap. It 
 Semantic HTML is not decoration. It is the difference between a document that says "this is navigation, this is the main content, this is a form field" and one that says "here is a wall of boxes."
 
 > **Quick answer:** Use `<header>`, `<nav>`, `<main>`, `<section>`, `<article>` and `<footer>` for structure, pair every `<label for>` with an input `id`, and let native attributes like `type="email"`, `required` and `minlength` handle validation. The browser gives you landmark navigation, keyboard support and error messages for free.
+
+![Semantic HTML, accessible forms, and inclusive design overview](/blog/semantic-html-forms-accessibility.jpg)
 
 ## Table of contents
 

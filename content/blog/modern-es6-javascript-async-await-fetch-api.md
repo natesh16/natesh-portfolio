@@ -2,6 +2,7 @@
 title: "Modern ES6+ JavaScript & Asynchronous Programming (Day 6)"
 date: 2026-11-29
 summary: "Master modern ES6+ JavaScript features, non-mutating array methods (map, filter, reduce), Promises, async/await, and the Fetch API. Build an interactive Quotes Generator app."
+image: /blog/modern-es6-async-fetch.jpg
 tags: JavaScript, ES6, Async/Await, Promises, Fetch API, Web Development, Beginner
 ---
 
@@ -10,6 +11,8 @@ Modern frameworks like React and Node.js are not built on 2010-era JavaScript. T
 This is Day 6 of the web development series. If you are just joining, start with the [complete HTML guide](/blog/complete-html-guide-beginner-to-advanced), continue with [semantic HTML and accessible forms](/blog/semantic-html-forms-accessibility), then [CSS fundamentals](/blog/css-fundamentals-selectors-colors-box-model), [responsive layouts with Flexbox and Grid](/blog/modern-responsive-layouts-flexbox-css-grid) and [JavaScript fundamentals with DOM manipulation](/blog/javascript-fundamentals-dom-manipulation).
 
 Yesterday you built a working To-Do list with `querySelector`, `addEventListener` and `textContent`. That app was fast because everything happened instantly on the page. Today you will add the two missing pieces: cleaner syntax, and the ability to talk to a server over the network.
+
+![Modern ES6 JavaScript, async/await, Promises, and Fetch API overview](/blog/modern-es6-async-fetch.jpg)
 
 ## Table of contents
 

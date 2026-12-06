@@ -2,6 +2,7 @@
 title: "Git, GitHub & Professional Developer Workflow: Beginner Guide (Day 7)"
 date: 2026-11-30
 summary: "Master Git and GitHub workflows for beginners. Learn version control mechanics, essential Git CLI commands, feature branching, merging, and protecting secrets with `.gitignore`."
+image: /blog/git-github-developer-workflow.jpg
 tags: Git and GitHub tutorial for beginners, Git CLI workflow, Git branching strategy, how to use .gitignore, git checkout -b, push local repo to GitHub, professional developer workflow.
 ---
 
@@ -11,6 +12,8 @@ tags: Git and GitHub tutorial for beginners, Git CLI workflow, Git branching str
 Welcome to **Phase 2**! Every developer has experienced the panic of accidentally breaking working code with no easy way to undo it—or saving folders named `project-final`, `project-final-v2`, and `project-ACTUALLY-final`.
 
 Professional software engineering solves this with **Git** (a distributed version control system) and **GitHub** (a cloud platform for hosting Git repositories and collaborating with teams). Today, you will adopt the exact version control workflow used by engineering teams worldwide.
+
+![Git and GitHub professional developer workflow diagram](/blog/git-github-developer-workflow.jpg)
 
 ---
 

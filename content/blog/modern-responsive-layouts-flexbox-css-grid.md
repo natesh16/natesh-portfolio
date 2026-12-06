@@ -2,6 +2,7 @@
 title: "Modern Responsive Layouts with Flexbox and CSS Grid"
 date: 2026-11-27
 summary: "Learn responsive web design with CSS Flexbox and Grid. Build a sticky navbar, a reflowing 3-column portfolio grid with repeat(auto-fit, minmax(250px, 1fr)), and mobile-first media queries."
+image: /blog/responsive-css-flexbox-grid.jpg
 tags: CSS, Flexbox, CSS Grid, Responsive Design, Web Development, Beginner
 ---
 
@@ -12,6 +13,8 @@ The fix is rarely "add more media queries". It is choosing the right layout tool
 This guide covers both, then combines them into a sticky responsive navbar and a three-column project portfolio grid that collapses cleanly to a single column on a 320px screen.
 
 > **Quick answer:** Use Flexbox for rows and columns of components, and CSS Grid for page-level two-dimensional layouts. Write mobile-first CSS, enhance it with `@media (min-width: 768px)`, and let card grids reflow with `grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));` instead of hard-coding a column count for every screen size.
+
+![Responsive CSS layouts with Flexbox, CSS Grid, and mobile-first breakpoints](/blog/responsive-css-flexbox-grid.jpg)
 
 ## Table of contents
 

@@ -2,6 +2,7 @@
 title: "Introduction to Node.js & npm: Architecture, Core Modules & ES Modules Guide"
 date: 2026-12-02
 summary: "Learn how to run JavaScript outside the browser with Node.js and npm. Master the V8 event loop, core modules (fs, path, http), package.json, ES Modules, and build a Node.js JSON CLI tool."
+image: /blog/nodejs-npm-architecture.jpg
 tags: Node.js, npm, ES Modules, Backend, JavaScript, Web Development, Beginner
 ---
 
@@ -10,6 +11,8 @@ For years, JavaScript was trapped inside the web browser. **Node.js** changed th
 In this guide you will see what Node.js actually is under the hood, use its built-in system modules, manage packages with **npm**, and build a small command-line tool that reads and writes real files on disk.
 
 If you are new to modern JavaScript syntax, read [Modern ES6+ JavaScript and Asynchronous Programming](/blog/modern-es6-javascript-async-await-fetch-api) first. Everything here assumes you are comfortable with `const`, arrow functions, destructuring and `async`/`await`.
+
+![Node.js and npm architecture, core modules, and ES Modules overview](/blog/nodejs-npm-architecture.jpg)
 
 ## Table of contents
 
