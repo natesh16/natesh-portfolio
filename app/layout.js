@@ -120,7 +120,7 @@ const jsonLd = {
       name: 'Natesh — Full-Stack Development & SEO',
       alternateName: 'Natesh',
       url: SITE_URL,
-      image: absoluteUrl('/profile.png'),
+      image: absoluteUrl('/opengraph-image'),
       description,
       slogan: SITE_TAGLINE,
       serviceType: [
@@ -187,7 +187,6 @@ const jsonLd = {
       name: profile.name,
       jobTitle: profile.title,
       url: SITE_URL,
-      image: absoluteUrl('/profile.png'),
       email: profile.email,
       description,
       worksFor: { '@id': `${SITE_URL}/#business` },

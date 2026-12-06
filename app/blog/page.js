@@ -23,7 +23,7 @@ export default function BlogIndex() {
   const tags = [...new Set(posts.flatMap((p) => p.tags))];
   return (
     <main className="page" id="main">
-      <div className="in narrow">
+      <div className="in">
         <p className="kicker">Blog</p>
         <h1 className="page-title">Notes from the build.</h1>
         <p className="sub">

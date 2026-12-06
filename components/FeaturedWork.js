@@ -5,7 +5,7 @@ export default function FeaturedWork() {
   return (
     <section id="work" className="bg-slate-950 py-24 text-white sm:py-28">
       <div className="in">
-        <div className="max-w-2xl">
+        <div className="w-full">
           <span className="kicker text-mint">Selected Builds</span>
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-white">
             Production systems &amp; custom internal platforms.
@@ -22,7 +22,7 @@ export default function FeaturedWork() {
               className="rounded-2xl border border-solid border-white/10 bg-[#11151f] p-7 shadow-glow sm:p-10"
             >
               <div className="flex flex-col justify-between gap-5 border-b border-solid border-white/10 pb-6 sm:flex-row sm:items-end">
-                <div className="max-w-2xl">
+                <div className="min-w-0 flex-1">
                   <span className="kicker mb-2 text-mint">{project.badge}</span>
                   <h3 className="mb-0 text-[clamp(1.45rem,2.8vw,2rem)] font-semibold leading-[1.15] tracking-[-0.025em] text-white">
                     {project.title}

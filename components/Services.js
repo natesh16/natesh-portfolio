@@ -12,12 +12,12 @@ export default function Services() {
   return (
     <section id="services" className="bg-alabaster py-24 sm:py-28">
       <div className="in">
-        <div className="max-w-3xl">
+        <div className="w-full">
           <span className="kicker text-emerald-700">Services</span>
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
             One partner for the strategy, design and code behind your next growth stage.
           </h2>
-          <p className="mt-5 mb-0 max-w-[62ch] text-[17px] leading-[1.7] text-muted">
+          <p className="mt-5 mb-0 text-[17px] leading-[1.7] text-muted">
             Every engagement is scoped around a business outcome — more qualified leads, more
             completed orders, or a product your team can actually operate. No hand-offs between
             agencies, no mystery invoices.

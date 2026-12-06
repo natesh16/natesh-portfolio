@@ -11,12 +11,12 @@ export default function Pricing() {
       />
 
       <div className="in relative">
-        <div className="max-w-3xl">
+        <div className="w-full">
           <span className="kicker text-mint">Pricing</span>
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-white">
             Transparent tiers. Fixed scope. No surprise invoices.
           </h2>
-          <p className="mt-5 mb-0 max-w-[62ch] text-[17px] leading-[1.7] text-[#9ca3af]">
+          <p className="mt-5 mb-0 text-[17px] leading-[1.7] text-[#9ca3af]">
             Pick the level of build you need today. Every tier includes strategy, design and
             development from one person — so nothing gets lost between teams.
           </p>

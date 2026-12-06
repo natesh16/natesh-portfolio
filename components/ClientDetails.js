@@ -49,12 +49,12 @@ export default function ClientDetails() {
   return (
     <section id="client-details" className="bg-alabaster py-24 sm:py-28">
       <div className="in">
-        <div className="max-w-3xl">
+        <div className="w-full">
           <span className="kicker text-emerald-700">Why Work With Me</span>
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
             Built to earn your trust from the very first milestone.
           </h2>
-          <p className="mt-5 mb-0 max-w-[62ch] text-[17px] leading-[1.7] text-muted">
+          <p className="mt-5 mb-0 text-[17px] leading-[1.7] text-muted">
             You work directly with the engineer designing, building, and deploying your product—with
             fixed pricing starting at $50 and clear deliverables before work begins.
           </p>

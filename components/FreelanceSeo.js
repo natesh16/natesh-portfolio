@@ -34,7 +34,7 @@ export default function FreelanceSeo() {
   return (
     <section id="freelance" className="bg-white py-24 sm:py-28" aria-labelledby="freelance-title">
       <div className="in">
-        <div className="max-w-3xl">
+        <div className="w-full">
           <span className="kicker text-emerald-700">Freelance services</span>
           <h2
             id="freelance-title"
@@ -42,7 +42,7 @@ export default function FreelanceSeo() {
           >
             Hire one freelance React developer for the whole build.
           </h2>
-          <p className="mt-5 mb-0 max-w-[64ch] text-[17px] leading-[1.7] text-muted">
+          <p className="mt-5 mb-0 text-[17px] leading-[1.7] text-muted">
             One freelancer instead of a hand-off chain: a full-stack partner who scopes, designs,
             builds and ships, then hands over code your team can run. Remote, documented and priced
             before work starts — from a single page fix to a months-long SaaS build.
