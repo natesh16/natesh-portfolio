@@ -1,7 +1,6 @@
 import { FiArrowRight, FiArrowUpRight, FiCheck } from 'react-icons/fi';
 import { hero } from '../data/consulting';
 import Button from './ui/Button';
-import Typewriter from './Typewriter';
 
 export default function Hero() {
   return (
@@ -20,13 +19,7 @@ export default function Hero() {
           </p>
 
           <h1 className="hero-title mt-6 font-semibold text-white">
-            <span className="sr-only">
-              {hero.headline} {hero.typed[0]}
-            </span>
-            <span aria-hidden="true">{hero.headline}</span>{' '}
-            <span className="text-gradient type-block" aria-hidden="true">
-              <Typewriter phrases={hero.typed} />
-            </span>
+            Freelance Full-Stack Developer & UI/UX Designer
           </h1>
 
           <p className="mt-6 w-full text-[17px] leading-[1.7] text-[#a3aab8]">

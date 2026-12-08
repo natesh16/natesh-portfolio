@@ -4,6 +4,7 @@ import FreelanceSeo from '../components/FreelanceSeo';
 import FeaturedWork from '../components/FeaturedWork';
 import Pricing from '../components/Pricing';
 import ClientDetails from '../components/ClientDetails';
+import Faq from '../components/Faq';
 import Contact from '../components/Contact';
 import {
   HOME_DESCRIPTION,
@@ -19,7 +20,7 @@ export const metadata = {
   description: HOME_DESCRIPTION,
   keywords: HOME_KEYWORDS,
   alternates: {
-    canonical: '/',
+    canonical: SITE_URL,
     types: { 'application/rss+xml': '/feed.xml' },
   },
   authors: [{ name: 'Natesh', url: SITE_URL }],
@@ -71,6 +72,7 @@ export default function Home() {
       <FeaturedWork />
       <Pricing />
       <ClientDetails />
+      <Faq />
       <Contact />
     </main>
   );

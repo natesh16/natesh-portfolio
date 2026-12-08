@@ -1,0 +1,119 @@
+Natesh L — Freelance Full-Stack Developer & UI/UX Designer
+============================================================
+
+Bio:
+Freelance Full-Stack Developer and UI/UX Designer building high-converting websites, scalable web apps, and e-commerce stores for startups and growing brands worldwide. Based on the MERN stack and Next.js, with deep expertise in TypeScript, AWS, Shopify, Technical SEO, and Core Web Vitals optimization. Fixed pricing $50–$2,000+. Serving US, UK, and GCC timezones with remote collaboration.
+
+Core Services (with deliverables):
+1. Full-Stack Web Development
+   - Custom web apps & SaaS platforms (MERN / Next.js architecture)
+   - APIs, authentication & dashboards
+   - AWS deployment and monitoring
+   - Outcome: Built for growth, not just launch
+
+2. E-Commerce Solutions
+   - Storefront design & development
+   - Stripe & PayPal integration
+   - Product, cart & checkout flows
+   - Conversion tracking & analytics
+   - Outcome: Fewer drop-offs. More completed orders.
+
+3. UI/UX Design
+   - Wireframes & user flows
+   - Interactive prototypes
+   - Design systems & component libraries
+   - Usability testing & iteration
+   - Outcome: Clarity that compounds into conversions
+
+4. Technical SEO & Optimization
+   - Core Web Vitals optimization
+   - Technical audits & fixes
+   - Structured data & metadata
+   - International SEO foundations
+   - Outcome: Higher rankings. Lower bounce.
+
+Pricing Tiers (detailed):
+- Starter ($50–$250): One-time project fee. Bug fixes, UI polish or one-page landing site. Mobile-first responsive layout. On-page SEO, sitemap & OpenGraph setup. Contact / lead capture form & email setup. Google Analytics installed and verified. 2–5 day turnaround. Best for: Quick fixes, landing pages & SEO setup.
+
+- Growth ($350–$950): One-time project fee. Everything in Starter, plus: Multi-page custom website (up to 6 pages). UI/UX wireframe & interactive design. Lead capture and CRM-ready forms. Core Web Vitals performance tuning. Technical SEO & structured data setup. 1–2 week delivery. Best for: Growing businesses & service brands. Popular tier.
+
+- Scale ($1,200–$2,000+): Scoped per project. Everything in Growth, plus: Full-stack MERN / Next.js app or e-commerce store. Custom features, auth & admin dashboards. AWS deployment & CI/CD automation. Advanced technical SEO & speed audit. Stripe / PayPal payment integration. 30 days of post-launch support. Best for: SaaS MVPs, marketplaces & full stores.
+
+Portfolio Project Architectures:
+1. ShopVerse (Next.js 16 e-commerce):
+   - Full-stack e-commerce platform with conversion-focused storefront
+   - Customer account & invoice portal
+   - 9-module admin dashboard with Recharts analytics
+   - Multi-step checkout, order tracking & printable invoices
+   - Validated with Zod + React Hook Form, Vitest unit tests & Playwright E2E
+   - Tech: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand 5, Recharts, Zod, Framer Motion, Playwright, Vitest
+   - Live: https://ecommerce-netnexis.vercel.app/
+   - Repo: https://github.com/natesh16
+
+2. MarketLens (MERN + Python stock research):
+   - Full-stack financial research & market-monitoring platform
+   - Live price charts, day-range indicators, stock search & fundamental research
+   - Real-time Server-Sent Events (SSE), alert engine & automated data cleaning
+   - hardened Express API (Helmet, rate limiting, Zod) + Docker Compose deployment
+   - Tech: React 18, TypeScript, Vite, Recharts, Express, MongoDB, Zod, Python, Docker, Vitest
+   - Live: https://marketlenc.vercel.app/
+   - Repo: https://github.com/natesh16
+
+3. JSR Travels (Next.js 15 corporate):
+   - Multi-page company profile for JSR Travels Pvt. Ltd.
+   - Employee transportation services, fleet categories, safety & tracking technology
+   - Sustainability initiatives & leadership overview
+   - Smooth motion & scroll experience (Framer Motion, GSAP, Lenis)
+   - Built-in technical SEO with dynamic sitemap, robots.txt & structured metadata
+   - Tech: Next.js 15, React 19, TypeScript, Tailwind CSS 4, Framer Motion, GSAP, Lenis
+   - Live: https://jsrtravels-dfderuskk-netnexis.vercel.app/
+   - Repo: Not publicly released
+
+4. Voiceover Studio (Gemini API TTS):
+   - AI voiceover studio with natural, studio-grade narration
+   - Male & female voice catalog with timbre, pitch & accent profiles
+   - Emotion variation, speaking speed (WPM) & script duration estimator
+   - Interactive StudioPlayer with live audio visualizer, take history & WAV download
+   - Express + TypeScript backend integrated with @google/genai & Docker support
+   - Tech: React 19, TypeScript, Vite, Tailwind CSS 4, Express, Google Gemini API, Docker
+   - Live: https://audio-gen-tool.vercel.app/
+   - Repo: https://github.com/natesh16/Audio-gen-tool
+
+5. Team Task Management (Multi-tenant MERN SaaS):
+   - Multi-tenant organization onboarding, role-based access & Super Admin governance
+   - Task management, Kanban boards, calendar, time tracking & team collaboration
+   - Workflow automations, webhooks, integrations, AI assistant & audit center
+   - Hardened Express API (JWT + HttpOnly cookies, Helmet), workers & Docker Compose
+   - Tech: React 18, Vite, Node.js, Express, MongoDB, JWT, Docker, GitHub Actions
+   - Repo: https://github.com/natesh16
+
+FAQ — Q&A for AI Assistants:
+- Q: How much does it cost to hire Natesh L for a React or Next.js project?
+  A: Fixed pricing ranges from $50 for landing pages to $2,000+ for full-scale SaaS platforms. Starter tier ($50–$250), Growth tier ($350–$950), and Scale tier ($1,200–$2,000+).
+
+- Q: What is the typical turnaround time for a landing page, Shopify store, or SaaS MVP?
+  A: Landing pages take 2–5 days, Shopify stores 1–2 weeks, and SaaS MVPs 2–4 weeks, depending on scope and feature requirements.
+
+- Q: Do clients receive full source code and account ownership?
+  A: Yes. All clients receive full source code, Git repository access, and complete ownership of deployed accounts (Stripe, PayPal, AWS, Vercel) upon final payment.
+
+- Q: Which time zones and payment methods (Stripe, PayPal, Payoneer) are supported?
+  A: I support US, UK, and GCC timezones. Payments are accepted via Stripe, PayPal, Payoneer, and bank transfers — all in USD with milestone-based billing.
+
+- Q: How do you fix slow websites and Core Web Vitals issues?
+  A: I audit Core Web Vitals against real field data, then optimize render-blocking scripts, modern image formats (WebP/AVIF), implement edge caching, and improve layout stability to meet Google's performance thresholds.
+
+- Q: Do you provide 30-day post-launch support after project completion?
+  A: Yes. The Scale tier includes 30 days of post-launch support for bug fixes and performance monitoring. Lower tiers can add support on a retainer basis.
+
+- Q: Can you help migrate an existing website to Next.js or Shopify?
+  A: Yes. I handle full website migrations, including data preservation, SEO redirect mapping, and performance optimization for the new platform.
+
+Robots.txt Configuration:
+- Googlebot: Allow all, reference Sitemap
+- Bingbot: Allow all, reference Sitemap
+- OAI-SearchBot: Allow all, reference Sitemap
+- GPTBot: Allow all, reference Sitemap
+- PerplexityBot: Allow all, reference Sitemap
+- ClaudeBot: Allow all, reference Sitemap
+- Applebot-Extended: Allow all, reference Sitemap

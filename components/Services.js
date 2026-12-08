@@ -22,6 +22,22 @@ export default function Services() {
             completed orders, or a product your team can actually operate. No hand-offs between
             agencies, no mystery invoices.
           </p>
+          <div className="mt-8 text-sm text-muted/60">
+            <a
+              href="/blog/deploying-a-mern-app-on-aws-ec2"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-emerald-700 transition">
+              Related: MERN stack deployment guide
+            </a>
+            <a
+              href="/blog/semantic-html-forms-accessibility"
+              rel="noopener noreferrer"
+              className="underline underline-offset-4 hover:text-emerald-700 transition"
+              style={{ marginLeft: '16px' }}
+            >
+              Related: Semantic HTML & forms
+            </a>
+          </div>
         </div>
 
         <div className="mt-14 grid gap-5 md:grid-cols-2">

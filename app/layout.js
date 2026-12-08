@@ -3,7 +3,7 @@ import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 import { profile } from '../data/portfolio';
-import { pricing, services } from '../data/consulting';
+import { pricing, services, featuredProjects } from '../data/consulting';
 import {
   SITE_DESCRIPTION,
   SITE_TAGLINE,
@@ -27,7 +27,7 @@ const description = SITE_DESCRIPTION;
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: SITE_TITLE, template: '%s | Natesh' },
+  title: { default: SITE_TITLE },
   description,
   applicationName: 'Natesh — Full-Stack Development & SEO',
   keywords: [
@@ -49,7 +49,7 @@ export const metadata = {
   publisher: 'Natesh',
   category: 'technology',
   alternates: {
-    canonical: '/',
+    canonical: SITE_URL,
     types: { 'application/rss+xml': '/feed.xml' },
   },
   robots: {
@@ -102,6 +102,63 @@ const expertise = [
   'CI/CD automation',
 ];
 
+const projectEntries = featuredProjects.map((project) => ({
+  '@type': 'SoftwareApplication',
+  name: project.title,
+  description: project.summary,
+  url: project.liveUrl || SITE_URL,
+  codeRepository: project.repoUrl,
+  operatingSystem: 'Web',
+  availableOnTheWeb: {
+    '@type': 'WebApplication',
+    url: project.liveUrl || SITE_URL,
+  },
+  keywords: project.stack.join(', '),
+}));
+
+const faqEntries = [
+  {
+    '@type': 'Question',
+    name: 'How much does it cost to hire Natesh L for a React or Next.js project?',
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: 'Fixed pricing ranges from $50 for landing pages to $2,000+ for full-scale SaaS platforms. Starter tier ($50–$250), Growth tier ($350–$950), and Scale tier ($1,200–$2,000+).',
+    },
+  },
+  {
+    '@type': 'Question',
+    name: 'What is the typical turnaround time for a landing page, Shopify store, or SaaS MVP?',
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: 'Landing pages take 2–5 days, Shopify stores 1–2 weeks, and SaaS MVPs 2–4 weeks, depending on scope and feature requirements.',
+    },
+  },
+  {
+    '@type': 'Question',
+    name: 'Do clients receive full source code and account ownership?',
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: 'Yes. All clients receive full source code, Git repository access, and complete ownership of deployed accounts (Stripe, PayPal, AWS, Vercel) upon final payment.',
+    },
+  },
+  {
+    '@type': 'Question',
+    name: 'Which time zones and payment methods (Stripe, PayPal, Payoneer) are supported?',
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: 'I support US, UK, and GCC timezones. Payments are accepted via Stripe, PayPal, Payoneer, and bank transfers — all in USD with milestone-based billing.',
+    },
+  },
+  {
+    '@type': 'Question',
+    name: 'How do you fix slow websites and Core Web Vitals issues?',
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: 'I audit Core Web Vitals against real field data, then optimize render-blocking scripts, modern image formats (WebP/AVIF), implement edge caching, and improve layout stability to meet Google\'s performance thresholds.',
+    },
+  },
+];
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -109,7 +166,7 @@ const jsonLd = {
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
       url: SITE_URL,
-      name: 'Natesh — Full-Stack Development & SEO',
+      name: SITE_TITLE,
       description,
       inLanguage: 'en',
       publisher: { '@id': `${SITE_URL}/#business` },
@@ -117,7 +174,7 @@ const jsonLd = {
     {
       '@type': 'ProfessionalService',
       '@id': `${SITE_URL}/#business`,
-      name: 'Natesh — Full-Stack Development & SEO',
+      name: SITE_TITLE,
       alternateName: 'Natesh',
       url: SITE_URL,
       image: absoluteUrl('/opengraph-image'),
@@ -185,6 +242,7 @@ const jsonLd = {
       '@type': 'Person',
       '@id': `${SITE_URL}/#person`,
       name: profile.name,
+      alternateName: 'Natesh Lakshmanan',
       jobTitle: profile.title,
       url: SITE_URL,
       email: profile.email,
@@ -192,6 +250,13 @@ const jsonLd = {
       worksFor: { '@id': `${SITE_URL}/#business` },
       sameAs: [profile.linkedin, profile.github],
       knowsAbout: expertise,
+      areaServed: ['US', 'UK', 'UAE', 'Global'],
+    },
+    ...projectEntries,
+    {
+      '@type': 'FAQPage',
+      '@id': `${SITE_URL}/#faq`,
+      mainEntity: faqEntries,
     },
   ],
 };

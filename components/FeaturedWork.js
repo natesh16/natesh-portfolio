@@ -62,7 +62,16 @@ export default function FeaturedWork() {
 
               <div className="mt-7 grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
                 <div>
-                  <p className="text-[16px] leading-[1.7] text-[#c7ccd6]">{project.summary}</p>
+                  <p className="text-[16px] leading-[1.7] text-[#c7ccd6]">
+                  {project.summary} {' '}
+                  <a
+                    href="/blog/connecting-express-mongodb-mongoose"
+                    rel="noopener noreferrer"
+                    className="underline underline-offset-2 text-emerald-600 hover:text-emerald-500 transition text-[14px]"
+                  >
+                    Read related tutorial
+                  </a>
+                </p>
 
                   <ul className="mt-6 grid gap-3">
                     {project.highlights.map((item) => (

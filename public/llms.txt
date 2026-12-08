@@ -1,0 +1,30 @@
+Natesh L — Freelance Full-Stack Developer & UI/UX Designer
+============================================================
+
+Bio:
+Freelance Full-Stack Developer and UI/UX Designer specializing in high-converting websites, scalable web applications, and e-commerce solutions. Expertise in React, Next.js, MERN, TypeScript, AWS, and Shopify. Fixed pricing $50–$2,000+. Serving clients across US, UK, and GCC timezones.
+
+Core Services:
+- Full-Stack Web Development: Custom business platforms, SaaS products, and internal tools built on MERN/Next.js architecture. APIs, authentication, dashboards, and AWS deployment.
+- E-Commerce Solutions: End-to-end online stores with Stripe/PayPal integration, product & checkout flows, conversion tracking, and analytics.
+- UI/UX Design: Wireframes, user flows, design systems, component libraries, and usability testing.
+- Technical SEO & Optimization: Core Web Vitals optimization, technical audits, structured data, and international SEO foundations.
+
+Pricing Tiers:
+- Starter ($50–$250): Bug fixes, UI polish, one-page landing site, mobile-first responsive layout, on-page SEO, sitemap & OpenGraph setup, contact/lead capture, Google Analytics setup, 2–5 day turnaround.
+- Growth ($350–$950): Everything in Starter, plus multi-page custom website (up to 6 pages), UI/UX wireframe & interactive design, lead capture & CRM-ready forms, Core Web Vitals performance tuning, technical SEO & structured data setup, 1–2 week delivery.
+- Scale ($1,200–$2,000+): Everything in Growth, plus full-stack MERN/Next.js app or e-commerce store, custom features & auth, admin dashboards, AWS deployment & CI/CD, advanced technical SEO & speed audit, Stripe/PayPal integration, 30 days of post-launch support.
+
+Portfolio Projects:
+- ShopVerse: Next.js 16 e-commerce platform with admin suite, Recharts analytics, Zod validation, Playwright E2E tests.
+- MarketLens: MERN + Python stock research platform with real-time SSE alerts, Docker Compose deployment, hardened Express API.
+- JSR Travels: Next.js 15 corporate profile for JSR Travels Pvt. Ltd., fleet showcase, safety tech, sustainability initiatives.
+- Voiceover Studio: AI TTS tool powered by Google Gemini API, customizable voice profiles, emotion control, WAV export.
+- Team Task Management: Multi-tenant MERN SaaS with Kanban boards, task/time tracking, workflow automations, audit logs, billing, and webhooks.
+
+Contact:
+- Email: nateshlakshmanan27@gmail.com
+- LinkedIn: https://linkedin.com/in/natesh-l
+- GitHub: https://github.com/natesh16
+
+Direct contact is preferred for project inquiries and free 20-minute calls.
