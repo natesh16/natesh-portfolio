@@ -33,3 +33,5 @@ Allow: /
     },
   })
 }
+
+export default GET
