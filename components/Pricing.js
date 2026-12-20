@@ -4,9 +4,13 @@ import Button from './ui/Button';
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="relative overflow-hidden bg-obsidian py-24 text-white sm:py-28">
+    <section id="pricing" className="relative overflow-hidden bg-[#060911] py-24 text-white sm:py-28">
       <div
-        className="pointer-events-none absolute left-1/2 top-0 h-[420px] w-[820px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.14),transparent_70%)] blur-2xl"
+        className="pointer-events-none absolute left-1/2 top-0 h-[440px] w-[880px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.16),rgba(56,189,248,0.08)_45%,transparent_72%)] blur-2xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute bottom-0 right-[-10%] h-[360px] w-[520px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(129,140,248,0.10),transparent_70%)] blur-3xl"
         aria-hidden="true"
       />
 

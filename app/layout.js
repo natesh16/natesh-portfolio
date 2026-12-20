@@ -280,7 +280,7 @@ export default function RootLayout({ children }) {
         <LineAccents />
         <div className="surface" aria-hidden="true" />
         <div className="surface-grain" aria-hidden="true" />
-        <Particles className="fx-particles" color="16, 185, 129" />
+        <Particles className="fx-particles" />
         <Navbar />
         {children}
         <Footer />

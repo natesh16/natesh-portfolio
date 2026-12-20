@@ -1,6 +1,5 @@
-// Ambient decoration layer: a dot grid, drifting editorial shapes and a few
-// page-edge labels. The particle constellation now lives in <Particles /> and
-// covers the whole viewport, so this component stays purely CSS-driven.
+// Ambient cosmic nebula layer: soft aurora emerald, celestial cyan, and deep
+// indigo glows that unify the dark obsidian and light alabaster sections.
 export default function BackgroundFX() {
   return (
     <div className="fx" aria-hidden="true">

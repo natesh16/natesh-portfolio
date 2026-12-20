@@ -3,8 +3,16 @@ import { featuredProjects } from '../data/consulting';
 
 export default function FeaturedWork() {
   return (
-    <section id="work" className="bg-slate-950 py-24 text-white sm:py-28">
-      <div className="in">
+    <section id="work" className="relative overflow-hidden bg-[#070a12] py-24 text-white sm:py-28">
+      <div
+        className="pointer-events-none absolute -left-32 top-16 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_70%)] blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -right-24 bottom-12 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle,rgba(52,211,153,0.11),transparent_70%)] blur-3xl"
+        aria-hidden="true"
+      />
+      <div className="in relative">
         <div className="w-full">
           <span className="kicker text-mint">Selected Builds</span>
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-white">
