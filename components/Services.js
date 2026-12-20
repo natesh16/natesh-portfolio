@@ -49,7 +49,7 @@ export default function Services() {
                 className="group relative flex flex-col overflow-hidden rounded-2xl border border-solid border-line bg-white p-7 shadow-[0_12px_28px_-20px_rgba(11,13,18,0.12)] transition duration-300 hover:-translate-y-1 hover:border-emerald-600 hover:shadow-lift sm:p-8"
               >
                 <div className="mb-6 flex items-start justify-between">
-                  <span className="grid h-12 w-12 place-items-center rounded-xl border border-solid border-line bg-[#ecfdf5] text-emerald-700 transition duration-300 group-hover:border-emerald-600 group-hover:bg-emerald-600 group-hover:text-white">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl border border-solid border-line bg-[var(--accent-soft-bg)] text-emerald-700 transition duration-300 group-hover:border-emerald-600 group-hover:bg-emerald-600 group-hover:text-white">
                     <Icon size={22} aria-hidden="true" />
                   </span>
                   <span className="font-mono text-[11px] tracking-[0.18em] text-muted-2">

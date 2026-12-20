@@ -47,13 +47,25 @@ export default function Faq() {
           <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
             Frequently Asked Questions
           </h2>
-          <div className="mt-8 max-w-2xl">
+          <p className="mt-4 mb-0 max-w-2xl text-[16.5px] leading-[1.7] text-muted">
+            Clear answers on pricing, turnaround, code ownership, and technical support.
+          </p>
+          <div className="mt-10 grid gap-4 md:grid-cols-2">
             {faqs.map((faq, i) => (
-              <details key={i} className="mb-6">
-                <summary className="cursor-pointer text-[17px] font-medium leading-snug text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600">
-                  {faq.question}
+              <details
+                key={i}
+                className="faq-item group rounded-2xl border border-solid border-line bg-white p-6 shadow-[0_12px_28px_-20px_rgba(11,13,18,0.12)] transition duration-200 hover:border-emerald-600/60"
+              >
+                <summary className="flex cursor-pointer list-none items-start justify-between gap-4 text-[16.5px] font-semibold leading-snug text-ink focus-visible:outline-none">
+                  <span>{faq.question}</span>
+                  <span
+                    className="faq-plus mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full border border-solid border-line bg-[var(--accent-soft-bg)] font-mono text-[14px] text-emerald-700 transition duration-200"
+                    aria-hidden="true"
+                  >
+                    +
+                  </span>
                 </summary>
-                <p className="mt-4 text-[15px] leading-relaxed text-muted">
+                <p className="mt-3.5 mb-0 border-t border-solid border-line/70 pt-3.5 text-[15px] leading-relaxed text-muted">
                   {faq.answer}
                 </p>
               </details>

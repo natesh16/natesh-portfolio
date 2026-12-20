@@ -3,13 +3,13 @@ import { featuredProjects } from '../data/consulting';
 
 export default function FeaturedWork() {
   return (
-    <section id="work" className="relative overflow-hidden bg-[#070a12] py-24 text-white sm:py-28">
+    <section id="work" className="relative overflow-hidden bg-[var(--cosmos-work)] py-24 text-white sm:py-28">
       <div
-        className="pointer-events-none absolute -left-32 top-16 h-[420px] w-[420px] rounded-full bg-[radial-gradient(circle,rgba(56,189,248,0.12),transparent_70%)] blur-3xl"
+        className="cosmic-glow-a pointer-events-none absolute -left-32 top-16 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle,rgb(var(--accent-2-rgb)/0.16),transparent_70%)] blur-3xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -right-24 bottom-12 h-[460px] w-[460px] rounded-full bg-[radial-gradient(circle,rgba(52,211,153,0.11),transparent_70%)] blur-3xl"
+        className="cosmic-glow-b pointer-events-none absolute -right-24 bottom-12 h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle,rgb(var(--accent-rgb)/0.15),transparent_70%)] blur-3xl"
         aria-hidden="true"
       />
       <div className="in relative">
@@ -43,7 +43,7 @@ export default function FeaturedWork() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-mint px-4 py-2.5 text-[13.5px] font-semibold text-obsidian transition hover:bg-[#6ee7b7]"
+                      className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-mint px-4 py-2.5 text-[13.5px] font-semibold text-obsidian transition hover:bg-[var(--mint-bright)]"
                     >
                       View Live Demo
                       <FiExternalLink aria-hidden="true" />

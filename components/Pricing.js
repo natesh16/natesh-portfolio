@@ -4,13 +4,13 @@ import Button from './ui/Button';
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="relative overflow-hidden bg-[#060911] py-24 text-white sm:py-28">
+    <section id="pricing" className="relative overflow-hidden bg-[var(--cosmos-pricing)] py-24 text-white sm:py-28">
       <div
-        className="pointer-events-none absolute left-1/2 top-0 h-[440px] w-[880px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.16),rgba(56,189,248,0.08)_45%,transparent_72%)] blur-2xl"
+        className="cosmic-glow-a pointer-events-none absolute left-1/2 top-0 h-[460px] w-[920px] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgb(var(--accent-strong-rgb)/0.19),rgb(var(--accent-2-rgb)/0.1)_45%,transparent_72%)] blur-2xl"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-0 right-[-10%] h-[360px] w-[520px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(129,140,248,0.10),transparent_70%)] blur-3xl"
+        className="cosmic-glow-b pointer-events-none absolute bottom-0 right-[-10%] h-[380px] w-[540px] rounded-full bg-[radial-gradient(ellipse_at_center,rgb(var(--accent-3-rgb)/0.14),transparent_70%)] blur-3xl"
         aria-hidden="true"
       />
 
@@ -32,7 +32,7 @@ export default function Pricing() {
               key={tier.id}
               className={`relative flex h-full flex-col rounded-2xl border border-solid p-7 transition duration-300 sm:p-8 ${
                 tier.popular
-                  ? 'border-mint/50 bg-[linear-gradient(180deg,#132a24_0%,#11151f_72%)] shadow-glow lg:-mt-4 lg:pb-10'
+                  ? 'border-mint/50 bg-[linear-gradient(180deg,var(--popular-card-top)_0%,#11151f_72%)] shadow-glow lg:-mt-4 lg:pb-10'
                   : 'border-white/10 bg-[#11151f] hover:border-white/25'
               }`}
             >
@@ -109,7 +109,7 @@ export default function Pricing() {
 
             <a
               href={pricingTrust.bookingUrl || '#contact'}
-              className="inline-flex shrink-0 items-center gap-2 text-[13.5px] font-semibold text-mint transition hover:text-[#6ee7b7]"
+              className="inline-flex shrink-0 items-center gap-2 text-[13.5px] font-semibold text-mint transition hover:text-[var(--mint-bright)]"
             >
               <FiCalendar aria-hidden="true" />
               {pricingTrust.bookingLabel} {pricingTrust.bookingCta}

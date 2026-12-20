@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { FiArrowUpRight } from 'react-icons/fi';
 import { profile, navLinks } from '../data/portfolio';
+import ThemeSwitcher from './ThemeSwitcher';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -40,6 +41,7 @@ export default function Navbar() {
           <a key={l.href} href={home ? l.href : `/${l.href}`}>{l.label}</a>
         ))}
         <Link href="/blog" aria-current={inBlog ? 'page' : undefined} className={inBlog ? 'on' : undefined}>Blog</Link>
+        <ThemeSwitcher />
         <a className="dl-nav" href={home ? '#contact' : '/#contact'}>
           <FiArrowUpRight aria-hidden="true" /> Start a project
         </a>

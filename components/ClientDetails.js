@@ -68,7 +68,7 @@ export default function ClientDetails() {
                 key={promise.title}
                 className="rounded-2xl border border-solid border-line bg-white p-6 shadow-[0_12px_28px_-20px_rgba(11,13,18,0.12)]"
               >
-                <span className="mb-4 grid h-11 w-11 place-items-center rounded-xl border border-solid border-line bg-[#ecfdf5] text-emerald-700">
+                <span className="mb-4 grid h-11 w-11 place-items-center rounded-xl border border-solid border-line bg-[var(--accent-soft-bg)] text-emerald-700">
                   <Icon size={20} aria-hidden="true" />
                 </span>
                 <h3 className="mb-2 text-[18px] font-semibold tracking-[-0.02em] text-ink">

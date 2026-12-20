@@ -49,9 +49,12 @@ export default function FreelanceSeo() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-x-12 gap-y-10 md:grid-cols-2">
+        <div className="mt-12 grid gap-5 md:grid-cols-2">
           {blocks.map((block) => (
-            <div key={block.title}>
+            <div
+              key={block.title}
+              className="rounded-2xl border border-solid border-line bg-alabaster/70 p-6 transition duration-300 hover:border-emerald-600/60 sm:p-7"
+            >
               <h3 className="mb-2.5 text-[19px] font-semibold leading-snug tracking-[-0.015em] text-ink">
                 {block.title}
               </h3>

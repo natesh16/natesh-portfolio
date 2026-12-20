@@ -13,8 +13,8 @@ export default function LineAccents() {
       <svg className="acc acc-ring" viewBox="0 0 120 120" fill="none">
         <circle cx="60" cy="60" r="52" stroke="currentColor" strokeDasharray="2 10" strokeWidth="1" />
         <circle cx="60" cy="60" r="36" stroke="currentColor" strokeOpacity="0.45" strokeDasharray="18 14" strokeWidth="0.8" />
-        <circle cx="60" cy="8" r="2.4" fill="#34d399" />
-        <circle cx="24" cy="60" r="1.8" fill="#38bdf8" />
+        <circle cx="60" cy="8" r="2.4" fill="var(--mint)" />
+        <circle cx="24" cy="60" r="1.8" fill="var(--nebula-cyan)" />
       </svg>
     </div>
   );

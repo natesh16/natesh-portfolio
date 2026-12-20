@@ -61,22 +61,33 @@ export default function Contact() {
   );
 
   return (
-    <section id="contact">
+    <section id="contact" className="bg-white py-24 sm:py-28">
       <div className="in ct">
         <div>
-          <h2>Have an idea? Let&rsquo;s build something meaningful.</h2>
-          <p className="sub">Send a message, or reach me directly.</p>
+          <span className="kicker text-emerald-700">Contact</span>
+          <h2 className="mb-0 text-[clamp(2rem,4.2vw,3.05rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-ink">
+            Have an idea? Let&rsquo;s build something meaningful.
+          </h2>
+          <p className="mt-4 mb-8 text-[17px] leading-[1.7] text-muted">
+            Send a message using the form, or reach me directly on email, LinkedIn, or GitHub.
+          </p>
           <div className="cl">
             <a href={`mailto:${profile.email}`}>
-              <FaEnvelope aria-hidden="true" />
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-solid border-line bg-[var(--accent-soft-bg)] text-emerald-700">
+                <FaEnvelope aria-hidden="true" />
+              </span>
               <span>{profile.email}</span>
             </a>
             <a className="ext" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
-              <FaLinkedinIn aria-hidden="true" />
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-solid border-line bg-[var(--accent-soft-bg)] text-emerald-700">
+                <FaLinkedinIn aria-hidden="true" />
+              </span>
               <span>linkedin.com/in/natesh-l</span>
             </a>
             <a className="ext" href={profile.github} target="_blank" rel="noopener noreferrer">
-              <FaGithub aria-hidden="true" />
+              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border border-solid border-line bg-[var(--accent-soft-bg)] text-emerald-700">
+                <FaGithub aria-hidden="true" />
+              </span>
               <span>github.com/natesh16</span>
             </a>
           </div>
@@ -94,7 +105,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <form className="card" noValidate onSubmit={onSubmit}>
+        <form className="card rounded-2xl border border-solid border-line bg-alabaster/70 p-7 sm:p-8" noValidate onSubmit={onSubmit}>
           <div className="hp" aria-hidden="true">
             <label htmlFor="cf-company">Company</label>
             <input id="cf-company" name="company" tabIndex={-1} autoComplete="off" />

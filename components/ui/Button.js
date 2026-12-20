@@ -6,7 +6,7 @@ const base =
 
 const variants = {
   primary:
-    'bg-mint text-obsidian shadow-[0_10px_30px_-12px_rgba(52,211,153,0.55)] hover:-translate-y-0.5 hover:bg-[#6ee7b7]',
+    'bg-mint text-obsidian shadow-[0_10px_30px_-12px_rgb(var(--accent-rgb)/0.55)] hover:-translate-y-0.5 hover:bg-[var(--mint-bright)]',
   secondary:
     'border border-solid border-white/20 bg-white/[0.03] text-white hover:-translate-y-0.5 hover:border-mint hover:text-mint',
   outline:

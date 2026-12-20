@@ -18,6 +18,8 @@ import Effects from '../components/Effects';
 import BackgroundFX from '../components/BackgroundFX';
 import LineAccents from '../components/LineAccents';
 import Particles from '../components/Particles';
+import CosmicCursor from '../components/CosmicCursor';
+import CopyGuard from '../components/CopyGuard';
 import SoundFX from '../components/SoundFX';
 
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
@@ -261,9 +263,10 @@ const jsonLd = {
   ],
 };
 
-// Runs before first paint so reveal animations never flash visible content.
+// Runs before first paint so reveal animations never flash visible content
+// and the saved cosmic color theme applies immediately on load.
 const animGate =
-  "if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim')";
+  "if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('anim');try{var t=localStorage.getItem('natesh-theme');if(t==='aurora'||t==='nebula'||t==='supernova'||t==='arctic')document.documentElement.dataset.theme=t;}catch(e){}";
 
 export default function RootLayout({ children }) {
   return (
@@ -281,6 +284,8 @@ export default function RootLayout({ children }) {
         <div className="surface" aria-hidden="true" />
         <div className="surface-grain" aria-hidden="true" />
         <Particles className="fx-particles" />
+        <CosmicCursor />
+        <CopyGuard />
         <Navbar />
         {children}
         <Footer />
